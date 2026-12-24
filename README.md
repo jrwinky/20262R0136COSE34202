@@ -1,0 +1,2 @@
+This is the source file for project 2 of Computer Network Class in Fall 2026, taught by Prof. Seyeon Kim.
+The goal of the project was to implement congestion control algorithm in the Network Layer and improve its performance. 100000 data were distributed among 5 members in the group, and within 1000 rounds the group needs to send as many data as possible. 
